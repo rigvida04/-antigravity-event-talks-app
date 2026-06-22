@@ -154,3 +154,6 @@ cython_debug/
 *help.txt
 *models_help.txt
 *cli_log.txt
+
+# Node dependency directory
+node_modules/

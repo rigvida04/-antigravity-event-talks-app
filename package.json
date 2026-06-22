@@ -1,0 +1,12 @@
+{
+  "name": "bigquery-release-pulse",
+  "version": "1.0.0",
+  "description": "Feed reader for BigQuery Release Notes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
